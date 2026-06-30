@@ -24,7 +24,7 @@ type Service struct {
 	Value float64 `json:"-"`
 	// Optional values indicating that at the specified Value, these service properties are required.
 	Replicas                                int       `json:"replicaCount,omitempty"`
-	Resources                               Resources `json:"resources,omitempty"`
+	Resources                               Resources `json:"resources"`
 	Storage                                 float64   `json:"-"`
 	PVC                                     string    `json:"storageSize,omitempty"`
 	NameInDocker, NameInK8s, PodName, Label string    `json:"-"`
@@ -32,8 +32,8 @@ type Service struct {
 	ContactSupport bool `json:"-"`
 }
 type Resources struct {
-	Limits   Resource `json:"limits,omitempty"`
-	Requests Resource `json:"requests,omitempty"`
+	Limits   Resource `json:"limits"`
+	Requests Resource `json:"requests"`
 }
 type Resource struct {
 	CPU, MEM, EPH float64 `json:"-"`

@@ -1,4 +1,4 @@
-golang 1.23
+golang 1.26.4
 shellcheck 0.7.1
 shfmt 3.11.0
 fd 8.2.1
